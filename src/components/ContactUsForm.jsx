@@ -78,7 +78,8 @@ const ContactUsForm = ({ popup = false, setContactModal }) => {
 
     setSubmitting(true);
     try {
-      const url = "https://evanoo-contact-db.onrender.com/api/contact";
+      // const url = "https://evanoo-contact-db.onrender.com/api/contact";
+      const url = "https://contacts-api.swasifintech.com/api/contact";
       // const url = "http://localhost:5000/api/contact";
       const response = await fetch(url, {
         method: "POST",
