@@ -165,6 +165,14 @@ const ContactUsForm = ({ popup = false, setContactModal }) => {
         peer-focus:font-semibold
         peer-focus:text-xs
         peer-focus:text-primary
+        peer-[:not(:placeholder-shown)]:top-0
+        peer-[:not(:placeholder-shown)]:-translate-y-1/2
+        peer-[:not(:placeholder-shown)]:rounded-md
+        peer-[:not(:placeholder-shown)]:px-1.5
+        peer-[:not(:placeholder-shown)]:py-0.5
+        peer-[:not(:placeholder-shown)]:bg-background/80
+        peer-[:not(:placeholder-shown)]:font-semibold
+        peer-[:not(:placeholder-shown)]:text-xs
         peer-placeholder-shown:top-1/2
         peer-placeholder-shown:-translate-y-1/2
         peer-placeholder-shown:bg-transparent
@@ -211,6 +219,14 @@ const ContactUsForm = ({ popup = false, setContactModal }) => {
         peer-focus:font-semibold
         peer-focus:text-xs
         peer-focus:text-primary
+        peer-[:not(:placeholder-shown)]:top-0
+        peer-[:not(:placeholder-shown)]:-translate-y-1/2
+        peer-[:not(:placeholder-shown)]:rounded-md
+        peer-[:not(:placeholder-shown)]:px-1.5
+        peer-[:not(:placeholder-shown)]:py-0.5
+        peer-[:not(:placeholder-shown)]:bg-background/80
+        peer-[:not(:placeholder-shown)]:font-semibold
+        peer-[:not(:placeholder-shown)]:text-xs
         peer-placeholder-shown:top-1/2
         peer-placeholder-shown:-translate-y-1/2
         peer-placeholder-shown:bg-transparent
@@ -256,6 +272,14 @@ const ContactUsForm = ({ popup = false, setContactModal }) => {
         peer-focus:font-semibold
         peer-focus:text-xs
         peer-focus:text-primary
+        peer-[:not(:placeholder-shown)]:top-0
+        peer-[:not(:placeholder-shown)]:-translate-y-1/2
+        peer-[:not(:placeholder-shown)]:rounded-md
+        peer-[:not(:placeholder-shown)]:px-1.5
+        peer-[:not(:placeholder-shown)]:py-0.5
+        peer-[:not(:placeholder-shown)]:bg-background/80
+        peer-[:not(:placeholder-shown)]:font-semibold
+        peer-[:not(:placeholder-shown)]:text-xs
         peer-placeholder-shown:top-1/2
         peer-placeholder-shown:-translate-y-1/2
         peer-placeholder-shown:bg-transparent
@@ -321,6 +345,15 @@ const ContactUsForm = ({ popup = false, setContactModal }) => {
         peer-focus:py-0.5
         peer-focus:text-xs
         peer-focus:font-semibold
+        peer-[:not(:placeholder-shown)]:-top-2.5
+        peer-[:not(:placeholder-shown)]:left-4
+        peer-[:not(:placeholder-shown)]:translate-y-0
+        peer-[:not(:placeholder-shown)]:rounded-md
+        peer-[:not(:placeholder-shown)]:bg-background
+        peer-[:not(:placeholder-shown)]:px-1.5
+        peer-[:not(:placeholder-shown)]:py-0.5
+        peer-[:not(:placeholder-shown)]:text-xs
+        peer-[:not(:placeholder-shown)]:font-semibold
         peer-placeholder-shown:top-1/2
         peer-placeholder-shown:-translate-y-1/2
         peer-placeholder-shown:bg-transparent
@@ -364,6 +397,14 @@ const ContactUsForm = ({ popup = false, setContactModal }) => {
         peer-focus:font-semibold
         peer-focus:text-xs
         peer-focus:text-primary
+        peer-[:not(:placeholder-shown)]:top-0
+        peer-[:not(:placeholder-shown)]:-translate-y-1/2
+        peer-[:not(:placeholder-shown)]:rounded-md
+        peer-[:not(:placeholder-shown)]:px-1.5
+        peer-[:not(:placeholder-shown)]:py-0.5
+        peer-[:not(:placeholder-shown)]:bg-background/80
+        peer-[:not(:placeholder-shown)]:font-semibold
+        peer-[:not(:placeholder-shown)]:text-xs
         peer-placeholder-shown:top-1/2
         peer-placeholder-shown:-translate-y-1/2
         peer-placeholder-shown:bg-transparent
@@ -424,6 +465,14 @@ const ContactUsForm = ({ popup = false, setContactModal }) => {
         peer-focus:font-semibold
         peer-focus:text-xs
         peer-focus:text-primary
+        peer-[:not(:placeholder-shown)]:top-0
+        peer-[:not(:placeholder-shown)]:-translate-y-1/2
+        peer-[:not(:placeholder-shown)]:rounded-md
+        peer-[:not(:placeholder-shown)]:px-1.5
+        peer-[:not(:placeholder-shown)]:py-0.5
+        peer-[:not(:placeholder-shown)]:bg-background/80
+        peer-[:not(:placeholder-shown)]:font-semibold
+        peer-[:not(:placeholder-shown)]:text-xs
         peer-placeholder-shown:top-4
         peer-placeholder-shown:translate-y-0
         peer-placeholder-shown:bg-transparent
